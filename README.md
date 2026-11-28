@@ -1,6 +1,6 @@
 # Emotion Recognition in Videos
 
-Simple demo that analyzes a video feed and displays the detected emotion alongside a representative image.
+Simple demonstration that analyzes a video feed and displays the detected emotion alongside a representative image.
 
 - Main script: [main.py](main.py)
 - Key symbols:
